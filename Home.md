@@ -1,4 +1,4 @@
-# codon-conservation-rate's wiki (in progress)
+# BioSeeker's Wiki
 
 ##  Glossary
 
